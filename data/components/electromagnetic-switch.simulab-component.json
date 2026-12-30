@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "design": {
+    "kind": "electromagnetic-switch",
+    "model": "electromagnetic-switch",
+    "name": "Electromagnetic switch",
+    "pins": [
+      {
+        "pin_id": "COIL_POS",
+        "label": "COIL_POS",
+        "side": "left",
+        "appearance": {
+          "label_size": 16.0,
+          "number_size": 16.0
+        }
+      },
+      {
+        "pin_id": "COIL_NEG",
+        "label": "COIL_NEG",
+        "side": "left",
+        "appearance": {
+          "label_size": 16.0,
+          "number_size": 16.0
+        }
+      },
+      {
+        "pin_id": "COM",
+        "label": "COM",
+        "side": "left",
+        "appearance": {
+          "label_size": 16.0,
+          "number_size": 16.0
+        }
+      },
+      {
+        "pin_id": "NO",
+        "label": "NO",
+        "side": "right"
+      },
+      {
+        "pin_id": "NC",
+        "label": "NC",
+        "side": "right"
+      }
+    ],
+    "properties": {
+      "ratedVoltage": 5,
+      "resistanceOhms": 70,
+      "delayUs": 10000
+    },
+    "category": "Relays",
+    "description": "Bare powered coil distinct from isolated COM/NO/NC contacts; use external driver",
+    "width": 220,
+    "body_color": "#1d2c3a",
+    "shape": "rounded",
+    "outline_color": "",
+    "lead_color": "",
+    "text_color": "",
+    "outline_width": 1.2,
+    "lead_width": 1.8,
+    "lead_length": 0.0
+  },
+  "stockOverride": true
+}

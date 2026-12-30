@@ -1,0 +1,428 @@
+{
+  "schemaVersion": 1,
+  "design": {
+    "kind": "mega2560",
+    "model": "mega2560",
+    "name": "Arduino Mega 2560",
+    "pins": [
+      {
+        "pin_id": "D0",
+        "label": "D0",
+        "side": "left"
+      },
+      {
+        "pin_id": "D1",
+        "label": "D1",
+        "side": "left"
+      },
+      {
+        "pin_id": "D2",
+        "label": "D2",
+        "side": "left"
+      },
+      {
+        "pin_id": "D3",
+        "label": "D3",
+        "side": "left"
+      },
+      {
+        "pin_id": "D4",
+        "label": "D4",
+        "side": "left"
+      },
+      {
+        "pin_id": "D5",
+        "label": "D5",
+        "side": "left"
+      },
+      {
+        "pin_id": "D6",
+        "label": "D6",
+        "side": "left"
+      },
+      {
+        "pin_id": "D7",
+        "label": "D7",
+        "side": "left"
+      },
+      {
+        "pin_id": "D8",
+        "label": "D8",
+        "side": "left"
+      },
+      {
+        "pin_id": "D9",
+        "label": "D9",
+        "side": "left"
+      },
+      {
+        "pin_id": "D10",
+        "label": "D10",
+        "side": "left"
+      },
+      {
+        "pin_id": "D11",
+        "label": "D11",
+        "side": "left"
+      },
+      {
+        "pin_id": "D12",
+        "label": "D12",
+        "side": "left"
+      },
+      {
+        "pin_id": "D13",
+        "label": "D13",
+        "side": "left"
+      },
+      {
+        "pin_id": "D14",
+        "label": "D14",
+        "side": "left"
+      },
+      {
+        "pin_id": "D15",
+        "label": "D15",
+        "side": "left"
+      },
+      {
+        "pin_id": "D16",
+        "label": "D16",
+        "side": "left"
+      },
+      {
+        "pin_id": "D17",
+        "label": "D17",
+        "side": "left"
+      },
+      {
+        "pin_id": "D18",
+        "label": "D18",
+        "side": "left"
+      },
+      {
+        "pin_id": "D19",
+        "label": "D19",
+        "side": "left"
+      },
+      {
+        "pin_id": "D20",
+        "label": "D20",
+        "side": "left"
+      },
+      {
+        "pin_id": "D21",
+        "label": "D21",
+        "side": "left"
+      },
+      {
+        "pin_id": "D22",
+        "label": "D22",
+        "side": "left"
+      },
+      {
+        "pin_id": "D23",
+        "label": "D23",
+        "side": "left"
+      },
+      {
+        "pin_id": "D24",
+        "label": "D24",
+        "side": "left"
+      },
+      {
+        "pin_id": "D25",
+        "label": "D25",
+        "side": "left"
+      },
+      {
+        "pin_id": "D26",
+        "label": "D26",
+        "side": "left"
+      },
+      {
+        "pin_id": "D27",
+        "label": "D27",
+        "side": "left"
+      },
+      {
+        "pin_id": "D28",
+        "label": "D28",
+        "side": "left"
+      },
+      {
+        "pin_id": "D29",
+        "label": "D29",
+        "side": "left"
+      },
+      {
+        "pin_id": "D30",
+        "label": "D30",
+        "side": "left"
+      },
+      {
+        "pin_id": "D31",
+        "label": "D31",
+        "side": "left"
+      },
+      {
+        "pin_id": "D32",
+        "label": "D32",
+        "side": "left"
+      },
+      {
+        "pin_id": "D33",
+        "label": "D33",
+        "side": "left"
+      },
+      {
+        "pin_id": "D34",
+        "label": "D34",
+        "side": "left"
+      },
+      {
+        "pin_id": "D35",
+        "label": "D35",
+        "side": "left"
+      },
+      {
+        "pin_id": "D36",
+        "label": "D36",
+        "side": "left"
+      },
+      {
+        "pin_id": "D37",
+        "label": "D37",
+        "side": "left"
+      },
+      {
+        "pin_id": "D38",
+        "label": "D38",
+        "side": "left"
+      },
+      {
+        "pin_id": "D39",
+        "label": "D39",
+        "side": "right"
+      },
+      {
+        "pin_id": "D40",
+        "label": "D40",
+        "side": "right"
+      },
+      {
+        "pin_id": "D41",
+        "label": "D41",
+        "side": "right"
+      },
+      {
+        "pin_id": "D42",
+        "label": "D42",
+        "side": "right"
+      },
+      {
+        "pin_id": "D43",
+        "label": "D43",
+        "side": "right"
+      },
+      {
+        "pin_id": "D44",
+        "label": "D44",
+        "side": "right"
+      },
+      {
+        "pin_id": "D45",
+        "label": "D45",
+        "side": "right"
+      },
+      {
+        "pin_id": "D46",
+        "label": "D46",
+        "side": "right"
+      },
+      {
+        "pin_id": "D47",
+        "label": "D47",
+        "side": "right"
+      },
+      {
+        "pin_id": "D48",
+        "label": "D48",
+        "side": "right"
+      },
+      {
+        "pin_id": "D49",
+        "label": "D49",
+        "side": "right"
+      },
+      {
+        "pin_id": "D50",
+        "label": "D50",
+        "side": "right"
+      },
+      {
+        "pin_id": "D51",
+        "label": "D51",
+        "side": "right"
+      },
+      {
+        "pin_id": "D52",
+        "label": "D52",
+        "side": "right"
+      },
+      {
+        "pin_id": "D53",
+        "label": "D53",
+        "side": "right"
+      },
+      {
+        "pin_id": "A0",
+        "label": "A0",
+        "side": "right"
+      },
+      {
+        "pin_id": "A1",
+        "label": "A1",
+        "side": "right"
+      },
+      {
+        "pin_id": "A2",
+        "label": "A2",
+        "side": "right"
+      },
+      {
+        "pin_id": "A3",
+        "label": "A3",
+        "side": "right"
+      },
+      {
+        "pin_id": "A4",
+        "label": "A4",
+        "side": "right"
+      },
+      {
+        "pin_id": "A5",
+        "label": "A5",
+        "side": "right"
+      },
+      {
+        "pin_id": "A6",
+        "label": "A6",
+        "side": "right"
+      },
+      {
+        "pin_id": "A7",
+        "label": "A7",
+        "side": "right"
+      },
+      {
+        "pin_id": "A8",
+        "label": "A8",
+        "side": "right"
+      },
+      {
+        "pin_id": "A9",
+        "label": "A9",
+        "side": "right"
+      },
+      {
+        "pin_id": "A10",
+        "label": "A10",
+        "side": "right"
+      },
+      {
+        "pin_id": "A11",
+        "label": "A11",
+        "side": "right"
+      },
+      {
+        "pin_id": "A12",
+        "label": "A12",
+        "side": "right"
+      },
+      {
+        "pin_id": "A13",
+        "label": "A13",
+        "side": "right"
+      },
+      {
+        "pin_id": "A14",
+        "label": "A14",
+        "side": "right"
+      },
+      {
+        "pin_id": "A15",
+        "label": "A15",
+        "side": "right"
+      },
+      {
+        "pin_id": "5V",
+        "label": "5V",
+        "side": "right"
+      },
+      {
+        "pin_id": "3V3",
+        "label": "3V3",
+        "side": "right"
+      },
+      {
+        "pin_id": "GND",
+        "label": "GND",
+        "side": "right"
+      },
+      {
+        "pin_id": "VIN",
+        "label": "VIN",
+        "side": "right"
+      },
+      {
+        "pin_id": "RESET",
+        "label": "RESET",
+        "side": "right"
+      },
+      {
+        "pin_id": "AREF",
+        "label": "AREF",
+        "side": "right"
+      },
+      {
+        "pin_id": "DEBUG",
+        "label": "DEBUG (virtual)",
+        "side": "right"
+      }
+    ],
+    "properties": {
+      "clockHz": 16000000
+    },
+    "category": "Microcontroller",
+    "description": "ATmega2560 16 MHz; native D0..53/A0..15; host requires separate Mega CPU profile",
+    "width": 240,
+    "body_color": "#1d2c3a",
+    "shape": "rounded",
+    "outline_color": "",
+    "lead_color": "",
+    "text_color": "",
+    "outline_width": 1.2,
+    "lead_width": 1.8,
+    "lead_length": 0.0,
+    "artwork": [
+      {
+        "kind": "rectangle",
+        "points": [
+          [
+            0.25,
+            0.452586
+          ],
+          [
+            0.75,
+            0.581897
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.0
+      }
+    ]
+  },
+  "stockOverride": true
+}
