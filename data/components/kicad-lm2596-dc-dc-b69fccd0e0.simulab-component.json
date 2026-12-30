@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "design": {
+    "kind": "kicad-lm2596-dc-dc-b69fccd0e0",
+    "model": "",
+    "name": "LM2596_DC-DC",
+    "pins": [
+      {
+        "pin_id": "1",
+        "label": "IN+",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "1"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.999087719298,
+            0.1698
+          ],
+          "inner_point": [
+            0.85649122807,
+            0.1698
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "2",
+        "label": "IN-",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "2"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.999087719298,
+            0.508466666667
+          ],
+          "inner_point": [
+            0.85649122807,
+            0.508466666667
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "3",
+        "label": "OUT-",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "3"
+          ],
+          "electrical_type": "power_in",
+          "point": [
+            0.000912280702,
+            0.508466666667
+          ],
+          "inner_point": [
+            0.14350877193,
+            0.508466666667
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "4",
+        "label": "OUT+",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "4"
+          ],
+          "electrical_type": "power_in",
+          "point": [
+            0.000912280702,
+            0.1698
+          ],
+          "inner_point": [
+            0.14350877193,
+            0.1698
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      }
+    ],
+    "properties": {},
+    "category": "KiCad",
+    "description": "",
+    "width": 285,
+    "body_color": "#1d2c3a",
+    "shape": "none",
+    "outline_color": "",
+    "lead_color": "",
+    "text_color": "",
+    "outline_width": 1.2,
+    "lead_width": 1.8,
+    "lead_length": 0.0,
+    "height": 120,
+    "artwork": [
+      {
+        "kind": "rectangle",
+        "points": [
+          [
+            0.14350877193,
+            0.000466666667
+          ],
+          [
+            0.85649122807,
+            0.6778
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.250456140351,
+            0.8302
+          ],
+          [
+            0.80658245614,
+            0.999533333333
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "LM2596 DC-DC"
+      }
+    ],
+    "kicad_reference": "U",
+    "kicad_origin": "c3e9ecf2bf7ee4ef3d830b4475346aba8de04f2050b0dadc61b643adc805a0a0"
+  }
+}

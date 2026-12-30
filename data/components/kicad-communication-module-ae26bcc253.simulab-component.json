@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "design": {
+    "kind": "kicad-communication-module-ae26bcc253",
+    "model": "rs485-module",
+    "name": "COMMUNICATION_MODULE",
+    "pins": [
+      {
+        "pin_id": "RO",
+        "label": "<RD(RXD)",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "1"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.000327868852,
+            0.126012269939
+          ],
+          "inner_point": [
+            0.095503512881,
+            0.126012269939
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "RE",
+        "label": "RE",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "2"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.000327868852,
+            0.375337423313
+          ],
+          "inner_point": [
+            0.095503512881,
+            0.375337423313
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "DE",
+        "label": "DE",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "3"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.000327868852,
+            0.624662576687
+          ],
+          "inner_point": [
+            0.095503512881,
+            0.624662576687
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "DI",
+        "label": ">DI(TXD)",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "4"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.000327868852,
+            0.873987730061
+          ],
+          "inner_point": [
+            0.095503512881,
+            0.873987730061
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "GND",
+        "label": "GND",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "5"
+          ],
+          "electrical_type": "power_in",
+          "point": [
+            0.999672131148,
+            0.873987730061
+          ],
+          "inner_point": [
+            0.904496487119,
+            0.873987730061
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "A",
+        "label": "A",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "6"
+          ],
+          "electrical_type": "no_connect",
+          "point": [
+            0.999672131148,
+            0.624662576687
+          ],
+          "inner_point": [
+            0.904496487119,
+            0.624662576687
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "B",
+        "label": "B",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "7"
+          ],
+          "electrical_type": "no_connect",
+          "point": [
+            0.999672131148,
+            0.375337423313
+          ],
+          "inner_point": [
+            0.904496487119,
+            0.375337423313
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "VCC",
+        "label": "VCC",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "8"
+          ],
+          "electrical_type": "power_in",
+          "point": [
+            0.999672131148,
+            0.126012269939
+          ],
+          "inner_point": [
+            0.904496487119,
+            0.126012269939
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      }
+    ],
+    "properties": {},
+    "category": "KiCad",
+    "description": "",
+    "width": 427,
+    "body_color": "#1d2c3a",
+    "shape": "none",
+    "outline_color": "",
+    "lead_color": "",
+    "text_color": "",
+    "outline_width": 1.2,
+    "lead_width": 1.8,
+    "lead_length": 0.0,
+    "height": 163,
+    "artwork": [
+      {
+        "kind": "rectangle",
+        "points": [
+          [
+            0.095503512881,
+            0.001349693252
+          ],
+          [
+            0.904496487119,
+            0.998650306748
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.328683840749,
+            0.437668711656
+          ],
+          [
+            0.699868852459,
+            0.562331288344
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "RS485 MODULE"
+      }
+    ],
+    "kicad_footprint": "Kicad-Footprint:RS485-TTL Module",
+    "kicad_reference": "U",
+    "kicad_origin": "5e8a8a2d2ab1073e048ac941447e00fe22eb0ebbb3fba0ca2fe490ff12de5fb9"
+  }
+}

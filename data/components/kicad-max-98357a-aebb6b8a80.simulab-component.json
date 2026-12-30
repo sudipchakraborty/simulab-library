@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "design": {
+    "kind": "kicad-max-98357a-aebb6b8a80",
+    "model": "max98357a",
+    "name": "MAX 98357A",
+    "pins": [
+      {
+        "pin_id": "LRCLK",
+        "label": "LRC",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "1"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.999948126801,
+            0.927789473684
+          ],
+          "inner_point": [
+            0.882829971182,
+            0.927789473684
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "BCLK",
+        "label": "BCLK",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "2"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.999948126801,
+            0.785192982456
+          ],
+          "inner_point": [
+            0.882829971182,
+            0.785192982456
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "DIN",
+        "label": "DIN",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "3"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.999948126801,
+            0.642596491228
+          ],
+          "inner_point": [
+            0.882829971182,
+            0.642596491228
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "GAIN",
+        "label": "GAIN",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "4"
+          ],
+          "electrical_type": "power_in",
+          "point": [
+            0.999948126801,
+            0.5
+          ],
+          "inner_point": [
+            0.882829971182,
+            0.5
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "SD",
+        "label": "SD",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "5"
+          ],
+          "electrical_type": "no_connect",
+          "point": [
+            0.999948126801,
+            0.357403508772
+          ],
+          "inner_point": [
+            0.882829971182,
+            0.357403508772
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "GND",
+        "label": "GND",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "6"
+          ],
+          "electrical_type": "power_in",
+          "point": [
+            0.999948126801,
+            0.214807017544
+          ],
+          "inner_point": [
+            0.882829971182,
+            0.214807017544
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "VIN",
+        "label": "Vin",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "7"
+          ],
+          "electrical_type": "power_in",
+          "point": [
+            0.999948126801,
+            0.072210526316
+          ],
+          "inner_point": [
+            0.882829971182,
+            0.072210526316
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "SPK_POS",
+        "label": "+",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "8"
+          ],
+          "electrical_type": "no_connect",
+          "point": [
+            0.004443804035,
+            0.286105263158
+          ],
+          "inner_point": [
+            0.121561959654,
+            0.286105263158
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "SPK_NEG",
+        "label": "-",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "9"
+          ],
+          "electrical_type": "no_connect",
+          "point": [
+            0.004443804035,
+            0.713894736842
+          ],
+          "inner_point": [
+            0.121561959654,
+            0.713894736842
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      }
+    ],
+    "properties": {},
+    "category": "KiCad",
+    "description": "",
+    "width": 347,
+    "body_color": "#1d2c3a",
+    "shape": "none",
+    "outline_color": "",
+    "lead_color": "",
+    "text_color": "",
+    "outline_width": 1.2,
+    "lead_width": 1.8,
+    "lead_length": 0.0,
+    "height": 285,
+    "artwork": [
+      {
+        "kind": "rectangle",
+        "points": [
+          [
+            0.121561959654,
+            0.000912280702
+          ],
+          [
+            0.882829971182,
+            0.999087719298
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            5.1873199e-05,
+            0.464350877193
+          ],
+          [
+            0.571002881844,
+            0.535649122807
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "4-8 ohm Speaker"
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.265031700288,
+            0.428701754386
+          ],
+          [
+            0.797919308357,
+            0.5
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "MAX 98357A 12S"
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.379221902017,
+            0.5
+          ],
+          [
+            0.683729106628,
+            0.571298245614
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "MONO Amp"
+      }
+    ],
+    "kicad_footprint": "Kicad-Footprint:AMPLIFIER MAX98357A",
+    "kicad_reference": "U",
+    "kicad_origin": "9d685da51a7d60310b7b48583d1dd6b6c7481482437d95b9f63070e12c88e24f"
+  }
+}

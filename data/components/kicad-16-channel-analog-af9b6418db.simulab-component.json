@@ -1,0 +1,566 @@
+{
+  "schemaVersion": 1,
+  "design": {
+    "kind": "kicad-16-channel-analog-af9b6418db",
+    "model": "mux4067",
+    "name": "16_Channel_Analog_",
+    "pins": [
+      {
+        "pin_id": "C15",
+        "label": "C15",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "1"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.000327868852,
+            0.029170731707
+          ],
+          "inner_point": [
+            0.111366120219,
+            0.029170731707
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "C14",
+        "label": "C14",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "2"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.000327868852,
+            0.087477761836
+          ],
+          "inner_point": [
+            0.111366120219,
+            0.087477761836
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "C13",
+        "label": "C13",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "3"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.000327868852,
+            0.145784791966
+          ],
+          "inner_point": [
+            0.111366120219,
+            0.145784791966
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "C12",
+        "label": "C12",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "4"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.000327868852,
+            0.204091822095
+          ],
+          "inner_point": [
+            0.111366120219,
+            0.204091822095
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "C11",
+        "label": "C11",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "5"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.000327868852,
+            0.262398852224
+          ],
+          "inner_point": [
+            0.111366120219,
+            0.262398852224
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "C10",
+        "label": "C10",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "6"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.000327868852,
+            0.320705882353
+          ],
+          "inner_point": [
+            0.111366120219,
+            0.320705882353
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "C9",
+        "label": "C9",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "7"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.000327868852,
+            0.379012912482
+          ],
+          "inner_point": [
+            0.111366120219,
+            0.379012912482
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "C8",
+        "label": "C8",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "8"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.000327868852,
+            0.437319942611
+          ],
+          "inner_point": [
+            0.111366120219,
+            0.437319942611
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "C7",
+        "label": "C7",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "9"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.000327868852,
+            0.49562697274
+          ],
+          "inner_point": [
+            0.111366120219,
+            0.49562697274
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "C6",
+        "label": "C6",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "10"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.000327868852,
+            0.553934002869
+          ],
+          "inner_point": [
+            0.111366120219,
+            0.553934002869
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "C5",
+        "label": "C5",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "11"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.000327868852,
+            0.612241032999
+          ],
+          "inner_point": [
+            0.111366120219,
+            0.612241032999
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "C4",
+        "label": "C4",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "12"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.000327868852,
+            0.670548063128
+          ],
+          "inner_point": [
+            0.111366120219,
+            0.670548063128
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "C3",
+        "label": "C3",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "13"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.000327868852,
+            0.728855093257
+          ],
+          "inner_point": [
+            0.111366120219,
+            0.728855093257
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "C2",
+        "label": "C2",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "14"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.000327868852,
+            0.787162123386
+          ],
+          "inner_point": [
+            0.111366120219,
+            0.787162123386
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "C1",
+        "label": "C1",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "15"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.000327868852,
+            0.845469153515
+          ],
+          "inner_point": [
+            0.111366120219,
+            0.845469153515
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "C0",
+        "label": "C0",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "16"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.000327868852,
+            0.903776183644
+          ],
+          "inner_point": [
+            0.111366120219,
+            0.903776183644
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "GND",
+        "label": "GND",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "17"
+          ],
+          "electrical_type": "power_in",
+          "point": [
+            0.999672131148,
+            0.903776183644
+          ],
+          "inner_point": [
+            0.888633879781,
+            0.903776183644
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "VCC",
+        "label": "VCC",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "18"
+          ],
+          "electrical_type": "power_in",
+          "point": [
+            0.999672131148,
+            0.787162123386
+          ],
+          "inner_point": [
+            0.888633879781,
+            0.787162123386
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "EN",
+        "label": "EN",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "19"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.999672131148,
+            0.699701578192
+          ],
+          "inner_point": [
+            0.888633879781,
+            0.699701578192
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "S0",
+        "label": "S0",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "20"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.999672131148,
+            0.553934002869
+          ],
+          "inner_point": [
+            0.888633879781,
+            0.553934002869
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "S1",
+        "label": "S1",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "21"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.999672131148,
+            0.466473457676
+          ],
+          "inner_point": [
+            0.888633879781,
+            0.466473457676
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "S2",
+        "label": "S2",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "22"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.999672131148,
+            0.379012912482
+          ],
+          "inner_point": [
+            0.888633879781,
+            0.379012912482
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "S3",
+        "label": "S3",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "23"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.999672131148,
+            0.291552367288
+          ],
+          "inner_point": [
+            0.888633879781,
+            0.291552367288
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "COM",
+        "label": "SIG",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "24"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.999672131148,
+            0.145784791966
+          ],
+          "inner_point": [
+            0.888633879781,
+            0.145784791966
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      }
+    ],
+    "properties": {
+      "variant": "HC"
+    },
+    "category": "KiCad",
+    "description": "",
+    "width": 366,
+    "body_color": "#1d2c3a",
+    "shape": "none",
+    "outline_color": "",
+    "lead_color": "",
+    "text_color": "",
+    "outline_width": 1.2,
+    "lead_width": 1.8,
+    "lead_length": 0.0,
+    "height": 697,
+    "artwork": [
+      {
+        "kind": "rectangle",
+        "points": [
+          [
+            0.111366120219,
+            1.7216643e-05
+          ],
+          [
+            0.888633879781,
+            0.932929698709
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 0.5
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.208524590164,
+            0.970829268293
+          ],
+          [
+            0.858098360656,
+            0.999982783357
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "16 Channel Analog "
+      }
+    ],
+    "kicad_reference": "U",
+    "kicad_origin": "7843d7a3f3023ccda55416b275e5ffb51033352d20672e0e3fd038d6e395dcfd"
+  }
+}

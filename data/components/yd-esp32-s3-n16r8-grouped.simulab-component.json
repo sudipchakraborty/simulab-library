@@ -1,0 +1,1725 @@
+{
+  "schemaVersion": 1,
+  "design": {
+    "kind": "yd-esp32-s3-n16r8-grouped",
+    "model": "yd-esp32-s3-n16r8-grouped",
+    "name": "YD-ESP32-S3-N16R8 (Grouped Pins)",
+    "pins": [
+      {
+        "pin_id": "P1.1",
+        "label": "3V3",
+        "side": "left",
+        "edge_position": 7.894736842105263,
+        "lead_length": 80.0,
+        "drawn_position": [
+          -0.14285742,
+          0.03289463
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            8.700934974779784,
+            -18.73065884975476
+          ],
+          "name_offset": [
+            13.692985620466615,
+            -1.6488962675362018
+          ],
+          "number_font_family": "8514oem",
+          "name_font_family": "Arial"
+        }
+      },
+      {
+        "pin_id": "P1.2",
+        "label": "3V3",
+        "side": "left",
+        "edge_position": 10.526315789473685,
+        "lead_length": 80.0,
+        "drawn_position": [
+          -0.14285714,
+          0.08552663
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            7.884612805170413,
+            -18.551856137183876
+          ],
+          "name_offset": [
+            11.780252942883067,
+            -0.3109384410901299
+          ],
+          "number_font_family": "8514oem",
+          "name_font_family": "Arial"
+        }
+      },
+      {
+        "pin_id": "P1.3",
+        "label": "EN / RST",
+        "side": "left",
+        "edge_position": 13.157894736842104,
+        "lead_length": 80.0,
+        "drawn_position": [
+          -0.14285714,
+          0.13815763
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            9.20631870329904,
+            -18.925104137183865
+          ],
+          "name_offset": [
+            10.74615199381877,
+            1.2908557954033313
+          ],
+          "number_font_family": "8514oem",
+          "name_font_family": "Arial"
+        }
+      },
+      {
+        "pin_id": "P1.4",
+        "label": "GPIO4 / UART1 TX",
+        "side": "left",
+        "edge_position": 18.42105263157895,
+        "lead_length": 80.0,
+        "drawn_position": [
+          -0.14285742,
+          0.21710563
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            9.556741005822552,
+            -18.96439669300986
+          ],
+          "name_offset": [
+            14.712000912355649,
+            0.7382481651494857
+          ],
+          "number_font_family": "8514oem",
+          "name_font_family": "Arial"
+        }
+      },
+      {
+        "pin_id": "P1.5",
+        "label": "GPIO5 / UART1 RX",
+        "side": "left",
+        "edge_position": 21.05263157894737,
+        "lead_length": 80.0,
+        "drawn_position": [
+          -0.14285714,
+          0.28289463
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            9.937566551867967,
+            -17.844591757663892
+          ],
+          "name_offset": [
+            16.423084868109868,
+            -0.7862727259506528
+          ],
+          "number_font_family": "8514oem",
+          "name_font_family": "Arial"
+        }
+      },
+      {
+        "pin_id": "P1.6",
+        "label": "GPIO6 / UART2 TX",
+        "side": "left",
+        "edge_position": 26.31578947368421,
+        "lead_length": 80.0,
+        "drawn_position": [
+          -0.14285699,
+          0.39473642
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            9.230756915627275,
+            -19.733138833168994
+          ],
+          "name_offset": [
+            11.072590827293311,
+            0.9325106465407771
+          ],
+          "number_font_family": "8514oem",
+          "name_font_family": "Arial"
+        }
+      },
+      {
+        "pin_id": "P1.7",
+        "label": "GPIO7 / UART2 RX",
+        "side": "left",
+        "edge_position": 28.94736842105263,
+        "lead_length": 80.0,
+        "drawn_position": [
+          -0.14285699,
+          0.44736842
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            9.036514581886209,
+            -18.36468470386069
+          ],
+          "name_offset": [
+            11.746653678524808,
+            -0.5300765295552878
+          ],
+          "number_font_family": "8514oem",
+          "name_font_family": "Arial"
+        }
+      },
+      {
+        "pin_id": "P1.8",
+        "label": "GPIO15 / RE-DE",
+        "side": "left",
+        "edge_position": 31.57894736842105,
+        "lead_length": 80.0,
+        "drawn_position": [
+          -0.14285699,
+          0.50657942
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            8.59344024814515,
+            -20.33960519276104
+          ],
+          "name_offset": [
+            10.940414475210133,
+            -2.7609814743628363
+          ],
+          "number_font_family": "8514oem",
+          "name_font_family": "Arial"
+        }
+      },
+      {
+        "pin_id": "P1.9",
+        "label": "GPIO16 / BCLK",
+        "side": "left",
+        "edge_position": 36.8421052631579,
+        "lead_length": 80.0,
+        "drawn_position": [
+          -0.14285714,
+          0.63815763
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            10.09636219215502,
+            -23.294757573158222
+          ],
+          "name_offset": [
+            8.381588701307209,
+            2.1721858855052005
+          ],
+          "number_font_family": "8514oem",
+          "name_font_family": "Arial"
+        }
+      },
+      {
+        "pin_id": "P1.10",
+        "label": "GPIO17 / LRC",
+        "side": "left",
+        "edge_position": 39.473684210526315,
+        "lead_length": 80.0,
+        "drawn_position": [
+          -0.14285699,
+          0.70394742
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            -7.583303533752186,
+            -20.505584423441633
+          ],
+          "name_offset": [
+            -7.0008215975782235,
+            0.4814802592502474
+          ],
+          "number_font_family": "8514oem",
+          "name_font_family": "Arial"
+        }
+      },
+      {
+        "pin_id": "P1.11",
+        "label": "GPIO18 / DIN",
+        "side": "left",
+        "edge_position": 42.10526315789474,
+        "lead_length": 80.0,
+        "drawn_position": [
+          -0.14285714,
+          0.76973663
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            -7.825226127795503,
+            -25.451604495087395
+          ],
+          "name_offset": [
+            -5.409408736792727,
+            1.3295601566164805
+          ],
+          "number_font_family": "8514oem",
+          "name_font_family": "Arial"
+        }
+      },
+      {
+        "pin_id": "P1.12",
+        "label": "GPIO8 / S0",
+        "side": "left",
+        "edge_position": 47.36842105263158,
+        "lead_length": 80.0,
+        "drawn_position": [
+          -0.14285714,
+          0.89473663
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            -5.8887989923163175,
+            -20.173903409593777
+          ],
+          "name_offset": [
+            -3.6181559959349556,
+            -0.43200000000001637
+          ],
+          "number_font_family": "8514oem",
+          "name_font_family": "Arial"
+        }
+      },
+      {
+        "pin_id": "P1.13",
+        "label": "GPIO3 / S1",
+        "side": "left",
+        "edge_position": 50.0,
+        "lead_length": 80.0,
+        "drawn_position": [
+          -0.14285699,
+          0.96052642
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            -5.577569943130854,
+            -21.251431472943068
+          ],
+          "name_offset": [
+            -5.247129996612472,
+            0.0
+          ],
+          "number_font_family": "8514oem",
+          "name_font_family": "Arial"
+        }
+      },
+      {
+        "pin_id": "P1.14",
+        "label": "GPIO46 / INT",
+        "side": "left",
+        "edge_position": 52.63157894736842,
+        "lead_length": 80.0,
+        "drawn_position": [
+          -0.14285714,
+          1.01973663
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            -5.365230791254355,
+            -19.225125035797532
+          ],
+          "name_offset": [
+            -4.383129996612439,
+            2.060974000677561
+          ],
+          "number_font_family": "8514oem",
+          "name_font_family": "Arial"
+        }
+      },
+      {
+        "pin_id": "P1.15",
+        "label": "GPIO9 / S2",
+        "side": "left",
+        "edge_position": 55.26315789473684,
+        "lead_length": 80.0,
+        "drawn_position": [
+          -0.14285714,
+          1.07894763
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            -7.3656172283999055,
+            -20.32004737241209
+          ],
+          "name_offset": [
+            -5.247129996612443,
+            -2.0789220020324137
+          ],
+          "number_font_family": "8514oem",
+          "name_font_family": "Arial"
+        }
+      },
+      {
+        "pin_id": "P1.16",
+        "label": "GPIO10 / CS",
+        "side": "left",
+        "edge_position": 60.526315789473685,
+        "lead_length": 80.0,
+        "drawn_position": [
+          -0.14285699,
+          1.18421042
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            -7.468029856689519,
+            -19.144708571292085
+          ],
+          "name_offset": [
+            -6.103677604241923,
+            2.9321565025408063
+          ],
+          "number_font_family": "8514oem",
+          "name_font_family": "Arial"
+        }
+      },
+      {
+        "pin_id": "P1.17",
+        "label": "GPIO11 / MOSI",
+        "side": "left",
+        "edge_position": 63.1578947368421,
+        "lead_length": 80.0,
+        "drawn_position": [
+          -0.14285699,
+          1.23684253
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            -7.042130972682756,
+            -19.046212854911687
+          ],
+          "name_offset": [
+            -4.6702313805141245,
+            1.7357118898298722
+          ],
+          "number_font_family": "8514oem",
+          "name_font_family": "Arial"
+        }
+      },
+      {
+        "pin_id": "P1.18",
+        "label": "GPIO12 / SCK",
+        "side": "left",
+        "edge_position": 65.78947368421052,
+        "lead_length": 80.0,
+        "drawn_position": [
+          -0.13392814,
+          1.29605263
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            -13.356133011883685,
+            -19.91789650102021
+          ],
+          "name_offset": [
+            -10.49333493983363,
+            1.4277279449149773
+          ],
+          "number_font_family": "8514oem",
+          "name_font_family": "Arial"
+        }
+      },
+      {
+        "pin_id": "P1.19",
+        "label": "GPIO13 / MISO",
+        "side": "left",
+        "edge_position": 68.42105263157895,
+        "lead_length": 80.0,
+        "drawn_position": [
+          -0.14285714,
+          1.36842063
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            -9.004078974037775,
+            -20.721031971582534
+          ],
+          "name_offset": [
+            -4.841968936446079,
+            0.23700161101692174
+          ],
+          "number_font_family": "8514oem",
+          "name_font_family": "Arial"
+        }
+      },
+      {
+        "pin_id": "P1.20",
+        "label": "GPIO14 / PWM",
+        "side": "left",
+        "edge_position": 73.6842105263158,
+        "lead_length": 80.0,
+        "drawn_position": [
+          -0.14285714,
+          1.49342063
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            -5.468950625256383,
+            -22.1473851421174
+          ],
+          "name_offset": [
+            -5.427622032437256,
+            -9.771093017018075
+          ],
+          "number_font_family": "8514oem",
+          "name_font_family": "Arial"
+        }
+      },
+      {
+        "pin_id": "P1.21",
+        "label": "5V",
+        "side": "left",
+        "edge_position": 84.21052631578948,
+        "lead_length": 80.0,
+        "drawn_position": [
+          -0.14285714,
+          1.55921063
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            -5.130177303026237,
+            -19.54944058128126
+          ],
+          "name_offset": [
+            0.14469373850472778,
+            -0.06646458738987349
+          ],
+          "number_font_family": "8514oem",
+          "name_font_family": "Arial"
+        }
+      },
+      {
+        "pin_id": "P1.22",
+        "label": "GND",
+        "side": "left",
+        "edge_position": 86.84210526315789,
+        "lead_length": 80.0,
+        "drawn_position": [
+          -0.14285699,
+          1.63157942
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            -8.82961433699419,
+            -22.757577694168276
+          ],
+          "name_offset": [
+            -2.8556602130175293,
+            -2.8490397184236826
+          ],
+          "number_font_family": "8514oem",
+          "name_font_family": "Arial"
+        }
+      },
+      {
+        "pin_id": "P2.1",
+        "label": "GND",
+        "side": "right",
+        "edge_position": 7.894736842105263,
+        "lead_length": 80.0,
+        "drawn_position": [
+          1.46428586,
+          0.05263163
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            76.03644171727842,
+            -17.545442161393666
+          ],
+          "name_offset": [
+            -38.736511367027674,
+            1.097128843822901
+          ]
+        }
+      },
+      {
+        "pin_id": "P2.2",
+        "label": "GPIO43 / UART0 TX",
+        "side": "right",
+        "edge_position": 15.789473684210526,
+        "lead_length": 80.0,
+        "drawn_position": [
+          1.46428593,
+          0.19736837
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            321.72996284329633,
+            -19.695175289407217
+          ],
+          "name_offset": [
+            -36.787765523639905,
+            -1.2657266378708698
+          ]
+        }
+      },
+      {
+        "pin_id": "P2.3",
+        "label": "GPIO44 / UART0 RX",
+        "side": "right",
+        "edge_position": 13.157894736842104,
+        "lead_length": 80.0,
+        "drawn_position": [
+          1.46428586,
+          0.12499963
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            324.4157967171949,
+            -18.50444895550922
+          ],
+          "name_offset": [
+            -38.19824950786449,
+            0.906707149924955
+          ]
+        }
+      },
+      {
+        "pin_id": "P2.4",
+        "label": "GPIO1 / BZR",
+        "side": "right",
+        "edge_position": 21.05263157894737,
+        "lead_length": 80.0,
+        "drawn_position": [
+          1.46428586,
+          0.27631563
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            217.89540002978663,
+            -17.253739913631648
+          ],
+          "name_offset": [
+            -38.44158023312957,
+            -1.59016690779589
+          ]
+        }
+      },
+      {
+        "pin_id": "P2.5",
+        "label": "GPIO2",
+        "side": "right",
+        "edge_position": 23.68421052631579,
+        "lead_length": 80.0,
+        "drawn_position": [
+          1.46428586,
+          0.34210563
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            112.50340398586741,
+            -16.17913637760455
+          ],
+          "name_offset": [
+            -40.9759993670275,
+            2.321820663789026
+          ]
+        }
+      },
+      {
+        "pin_id": "P2.6",
+        "label": "GPIO42",
+        "side": "right",
+        "edge_position": 26.31578947368421,
+        "lead_length": 80.0,
+        "drawn_position": [
+          1.46428586,
+          0.40131563
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            128.15606286939033,
+            -18.631396027311894
+          ],
+          "name_offset": [
+            -42.006775406592055,
+            -0.49303806397290373
+          ]
+        }
+      },
+      {
+        "pin_id": "P2.7",
+        "label": "GPIO41 / L-PWM",
+        "side": "right",
+        "edge_position": 28.94736842105263,
+        "lead_length": 80.0,
+        "drawn_position": [
+          1.46428586,
+          0.46710563
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            271.0110491686198,
+            -19.403999097604583
+          ],
+          "name_offset": [
+            -40.10255629522476,
+            0.8057773000338102
+          ]
+        }
+      },
+      {
+        "pin_id": "P2.8",
+        "label": "GPIO40 / ENABLE",
+        "side": "right",
+        "edge_position": 34.21052631578947,
+        "lead_length": 80.0,
+        "drawn_position": [
+          1.46428593,
+          0.58552637
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            287.5033609898636,
+            -18.87769695550918
+          ],
+          "name_offset": [
+            -36.261901761510785,
+            0.5369510640405792
+          ]
+        }
+      },
+      {
+        "pin_id": "P2.9",
+        "label": "GPIO39 / PWM",
+        "side": "right",
+        "edge_position": 36.8421052631579,
+        "lead_length": 80.0,
+        "drawn_position": [
+          1.46428593,
+          0.63815837
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            233.57005816514572,
+            -18.631571379298407
+          ],
+          "name_offset": [
+            -40.34876737504089,
+            2.1836087657004555
+          ]
+        }
+      },
+      {
+        "pin_id": "P2.10",
+        "label": "GPIO38 / R-PWM",
+        "side": "right",
+        "edge_position": 42.10526315789474,
+        "lead_length": 80.0,
+        "drawn_position": [
+          1.46428593,
+          0.69736837
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            269.16349185832735,
+            -19.13517286161141
+          ],
+          "name_offset": [
+            -38.41128418555138,
+            0.8171276299249257
+          ]
+        }
+      },
+      {
+        "pin_id": "P2.11",
+        "label": "GPIO37 (PSRAM)",
+        "side": "right",
+        "edge_position": 47.36842105263158,
+        "lead_length": 80.0,
+        "drawn_position": [
+          1.46428593,
+          0.80921037
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            273.9415024659055,
+            -18.96718879951584
+          ],
+          "name_offset": [
+            -36.250987639197774,
+            -1.4335353479798414
+          ]
+        }
+      },
+      {
+        "pin_id": "P2.12",
+        "label": "GPIO36 (PSRAM)",
+        "side": "right",
+        "edge_position": 50.0,
+        "lead_length": 80.0,
+        "drawn_position": [
+          1.46428593,
+          0.86184237
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            270.4739205802051,
+            -18.664923133413936
+          ],
+          "name_offset": [
+            -36.0302677253336,
+            -2.4486822319864814
+          ]
+        }
+      },
+      {
+        "pin_id": "P2.13",
+        "label": "GPIO35 (PSRAM)",
+        "side": "right",
+        "edge_position": 52.63157894736842,
+        "lead_length": 80.0,
+        "drawn_position": [
+          1.46428593,
+          0.91447337
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            268.48780501262684,
+            -20.33349458330497
+          ],
+          "name_offset": [
+            -32.2604201735312,
+            -1.3289382319866263
+          ]
+        }
+      },
+      {
+        "pin_id": "P2.14",
+        "label": "GPIO0 (BOOT)",
+        "side": "right",
+        "edge_position": 57.89473684210526,
+        "lead_length": 80.0,
+        "drawn_position": [
+          1.46428586,
+          0.98684163
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            237.31790501685305,
+            -16.662525868683133
+          ],
+          "name_offset": [
+            -35.446299812466464,
+            -1.9055730609080683
+          ]
+        }
+      },
+      {
+        "pin_id": "P2.15",
+        "label": "GPIO45 / S3",
+        "side": "right",
+        "edge_position": 60.526315789473685,
+        "lead_length": 80.0,
+        "drawn_position": [
+          1.46428586,
+          1.05263163
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            217.06504206447016,
+            -17.586477703427704
+          ],
+          "name_offset": [
+            -40.65522636320452,
+            -0.9438865775755403
+          ]
+        }
+      },
+      {
+        "pin_id": "P2.16",
+        "label": "GPIO48 (RGB)",
+        "side": "right",
+        "edge_position": 63.1578947368421,
+        "lead_length": 80.0,
+        "drawn_position": [
+          1.46428593,
+          1.11184237
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            233.6506890719386,
+            -16.820772233631715
+          ],
+          "name_offset": [
+            -36.03419874354472,
+            -2.8161228289217206
+          ]
+        }
+      },
+      {
+        "pin_id": "P2.17",
+        "label": "GPIO47 / SCL",
+        "side": "right",
+        "edge_position": 68.42105263157895,
+        "lead_length": 80.0,
+        "drawn_position": [
+          1.46428536,
+          1.21052626
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            239.53600063125793,
+            -20.47545925110103
+          ],
+          "name_offset": [
+            -38.37365430286445,
+            0.38153300572309945
+          ]
+        }
+      },
+      {
+        "pin_id": "P2.18",
+        "label": "GPIO21 / SDA",
+        "side": "right",
+        "edge_position": 71.05263157894737,
+        "lead_length": 80.0,
+        "drawn_position": [
+          1.46428586,
+          1.28289463
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            239.19983186876755,
+            -22.448662080122745
+          ],
+          "name_offset": [
+            -39.92640766198997,
+            -0.706360707405338
+          ]
+        }
+      },
+      {
+        "pin_id": "P2.19",
+        "label": "GPIO20 USB D+",
+        "side": "right",
+        "edge_position": 76.3157894736842,
+        "lead_length": 80.0,
+        "drawn_position": [
+          1.46428586,
+          1.38815763
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            255.2382167315269,
+            -18.576688642419413
+          ],
+          "name_offset": [
+            -37.2075919925004,
+            -1.6167985857891836
+          ]
+        }
+      },
+      {
+        "pin_id": "P2.20",
+        "label": "GPIO19 USB D-",
+        "side": "right",
+        "edge_position": 78.94736842105263,
+        "lead_length": 80.0,
+        "drawn_position": [
+          1.46428593,
+          1.46052637
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            252.0239099575905,
+            -19.178259416356013
+          ],
+          "name_offset": [
+            -34.32612418064775,
+            -0.48937899427687626
+          ]
+        }
+      },
+      {
+        "pin_id": "P2.21",
+        "label": "GND",
+        "side": "right",
+        "edge_position": 84.21052631578948,
+        "lead_length": 80.0,
+        "drawn_position": [
+          1.46428593,
+          1.54605237
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            76.06647328861823,
+            -17.985575769758952
+          ],
+          "name_offset": [
+            -37.19319487660721,
+            -0.3079839449146675
+          ]
+        }
+      },
+      {
+        "pin_id": "P2.22",
+        "label": "GND",
+        "side": "right",
+        "edge_position": 86.84210526315789,
+        "lead_length": 80.0,
+        "drawn_position": [
+          1.46428586,
+          1.63815763
+        ],
+        "appearance": {
+          "stroke": "#550000",
+          "width": 4.0,
+          "label_size": 24.0,
+          "number_size": 24.0,
+          "number_offset": [
+            76.85488544221437,
+            -18.619242393057448
+          ],
+          "name_offset": [
+            -38.145940943138385,
+            -1.1926836465972883
+          ]
+        }
+      },
+      {
+        "pin_id": "DEBUG",
+        "label": "Debug (virtual)",
+        "side": "bottom",
+        "edge_position": 28.571428571428573,
+        "drawn_position": [
+          0.26785715,
+          0.94736842
+        ],
+        "appearance": {
+          "name_offset": [
+            62.58673865723148,
+            492.30526314462395
+          ]
+        }
+      },
+      {
+        "pin_id": "CONSOLE",
+        "label": "Console (virtual)",
+        "side": "bottom",
+        "edge_position": 71.42857142857143,
+        "drawn_position": [
+          0.69642857,
+          0.94736842
+        ],
+        "appearance": {
+          "name_offset": [
+            65.35335593443801,
+            489.2944384667917
+          ]
+        }
+      }
+    ],
+    "properties": {
+      "memoryVariant": "N16R8",
+      "boardRevision": "2022-V1.3",
+      "showPinLabels": true
+    },
+    "category": "Microcontroller",
+    "description": "YD-ESP32-S3 2022-V1.3 (V1120) with functional pin groups and 44 mapped carrier pads. Role labels document the reference application. Firmware configures the GPIO functions.",
+    "width": 560,
+    "body_color": "#fcf8f1",
+    "shape": "none",
+    "outline_color": "",
+    "lead_color": "",
+    "text_color": "",
+    "outline_width": 1.2,
+    "lead_width": 1.8,
+    "lead_length": 20.0,
+    "height": 760,
+    "artwork": [
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.5625,
+            0.223685
+          ],
+          [
+            0.741071,
+            0.256579
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "DEBUG"
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.571429,
+            0.421053
+          ],
+          [
+            0.741072,
+            0.447368
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "MODBUS"
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.455357,
+            0.677632
+          ],
+          [
+            0.607143,
+            0.723684
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "I2S"
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.401788,
+            0.973685
+          ],
+          [
+            0.669643,
+            1.013158
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "CD4067 MUX"
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.464286,
+            1.256579
+          ],
+          [
+            0.750001,
+            1.289474
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "SPI / MICROSD"
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.464285,
+            1.460526
+          ],
+          [
+            0.651786,
+            1.493421
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "PWM"
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.807144,
+            0.06579
+          ],
+          [
+            1.151786,
+            0.092106
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "PROGRAM UPLOAD"
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.696429,
+            0.611843
+          ],
+          [
+            0.8125,
+            0.638158
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "PWM"
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.428571,
+            0.822369
+          ],
+          [
+            0.848214,
+            0.868421
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "RESERVED FOR PSRAM"
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.823195,
+            1.230264
+          ],
+          [
+            0.901786,
+            1.256579
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "I2C"
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.66248,
+            1.401317
+          ],
+          [
+            0.883908,
+            1.434211
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "NATIVE USB"
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.330357,
+            0.027632
+          ],
+          [
+            0.758928,
+            0.078948
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "YD-ESP32-S3"
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.433929,
+            0.086843
+          ],
+          [
+            0.651786,
+            0.138159
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "N16R8"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            0.392857,
+            1.677632
+          ],
+          [
+            0.392857,
+            1.632895
+          ],
+          [
+            0.535714,
+            1.632895
+          ],
+          [
+            0.535714,
+            1.677632
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.432143,
+            1.644738
+          ],
+          [
+            0.517857,
+            1.671053
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "OTG"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            0.892838,
+            1.684211
+          ],
+          [
+            0.892838,
+            1.639474
+          ],
+          [
+            1.035695,
+            1.639474
+          ],
+          [
+            1.035695,
+            1.684211
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.932123,
+            1.644737
+          ],
+          [
+            1.017857,
+            1.672369
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "COM"
+      },
+      {
+        "kind": "rectangle",
+        "points": [
+          [
+            0.008929,
+            1e-06
+          ],
+          [
+            1.3125,
+            1.684212
+          ]
+        ],
+        "stroke": "#a00000",
+        "fill": "",
+        "width": 6.0
+      },
+      {
+        "kind": "rectangle",
+        "points": [
+          [
+            0.008929,
+            0.19079
+          ],
+          [
+            0.544643,
+            0.309211
+          ]
+        ],
+        "stroke": "#a00000",
+        "fill": "",
+        "width": 4.0
+      },
+      {
+        "kind": "rectangle",
+        "points": [
+          [
+            0.008928,
+            0.368421
+          ],
+          [
+            0.553572,
+            0.526316
+          ]
+        ],
+        "stroke": "#a00000",
+        "fill": "",
+        "width": 4.0
+      },
+      {
+        "kind": "rectangle",
+        "points": [
+          [
+            0.008928,
+            0.618421
+          ],
+          [
+            0.4375,
+            0.796053
+          ]
+        ],
+        "stroke": "#a00000",
+        "fill": "",
+        "width": 3.0
+      },
+      {
+        "kind": "rectangle",
+        "points": [
+          [
+            0.008928,
+            0.868421
+          ],
+          [
+            0.375,
+            1.105264
+          ]
+        ],
+        "stroke": "#a00000",
+        "fill": "",
+        "width": 4.0
+      },
+      {
+        "kind": "rectangle",
+        "points": [
+          [
+            0.008928,
+            1.164474
+          ],
+          [
+            0.4375,
+            1.401316
+          ]
+        ],
+        "stroke": "#a00000",
+        "fill": "",
+        "width": 5.0
+      },
+      {
+        "kind": "rectangle",
+        "points": [
+          [
+            0.008928,
+            1.453948
+          ],
+          [
+            0.428572,
+            1.506579
+          ]
+        ],
+        "stroke": "#a00000",
+        "fill": "",
+        "width": 3.5
+      },
+      {
+        "kind": "rectangle",
+        "points": [
+          [
+            0.910714,
+            1.177632
+          ],
+          [
+            1.31248,
+            1.309211
+          ]
+        ],
+        "stroke": "#a00000",
+        "fill": "",
+        "width": 3.0
+      },
+      {
+        "kind": "rectangle",
+        "points": [
+          [
+            0.857143,
+            0.782895
+          ],
+          [
+            1.31248,
+            0.94079
+          ]
+        ],
+        "stroke": "#a00000",
+        "fill": "",
+        "width": 3.5
+      },
+      {
+        "kind": "rectangle",
+        "points": [
+          [
+            0.892857,
+            1.361842
+          ],
+          [
+            1.31248,
+            1.486842
+          ]
+        ],
+        "stroke": "#a00000",
+        "fill": "",
+        "width": 3.5
+      },
+      {
+        "kind": "rectangle",
+        "points": [
+          [
+            0.758929,
+            0.098685
+          ],
+          [
+            1.31248,
+            0.217106
+          ]
+        ],
+        "stroke": "#a00000",
+        "fill": "",
+        "width": 3.0
+      },
+      {
+        "kind": "rectangle",
+        "points": [
+          [
+            0.375,
+            -0.092105
+          ],
+          [
+            0.910714,
+            1e-06
+          ]
+        ],
+        "stroke": "#a00000",
+        "fill": "",
+        "width": 8.0
+      },
+      {
+        "kind": "rectangle",
+        "points": [
+          [
+            0.830357,
+            0.559211
+          ],
+          [
+            1.31248,
+            0.723685
+          ]
+        ],
+        "stroke": "#a00000",
+        "fill": "",
+        "width": 3.5
+      }
+    ],
+    "body_bounds": [
+      0.03571428571428571,
+      0.05263157894736842,
+      0.9642857142857143,
+      0.9473684210526315
+    ],
+    "replace_model_glyph": true,
+    "body_pin_layout": true
+  },
+  "stockOverride": true
+}

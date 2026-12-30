@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "design": {
+    "kind": "led-bicolour",
+    "model": "led",
+    "name": "LED-Bicolour",
+    "pins": [
+      {
+        "pin_id": "A",
+        "label": "A",
+        "side": "left"
+      },
+      {
+        "pin_id": "K",
+        "label": "K",
+        "side": "right"
+      }
+    ],
+    "properties": {
+      "color": "#ef6461",
+      "forwardVoltageV": 1.5,
+      "forwardResistanceOhms": 10,
+      "minimumVisibleCurrentMa": 0.1
+    },
+    "category": "OptoElectronics",
+    "description": "This is  bicolour LED",
+    "width": 220,
+    "body_color": "#1d2c3a",
+    "shape": "rounded",
+    "outline_color": "",
+    "lead_color": "",
+    "text_color": "",
+    "outline_width": 1.2,
+    "lead_width": 1.8,
+    "lead_length": 0.0
+  }
+}

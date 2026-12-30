@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "design": {
+    "kind": "kicad-ws2812-cee88e7c21",
+    "model": "",
+    "name": "WS2812",
+    "pins": [
+      {
+        "pin_id": "1",
+        "label": "VCC",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "1"
+          ],
+          "electrical_type": "power_in",
+          "point": [
+            0.002657342657,
+            0.286853146853
+          ],
+          "inner_point": [
+            0.286853146853,
+            0.286853146853
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "2",
+        "label": "2",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "2"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.002657342657,
+            0.571048951049
+          ],
+          "inner_point": [
+            0.286853146853,
+            0.571048951049
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "3",
+        "label": "GND",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "3"
+          ],
+          "electrical_type": "power_in",
+          "point": [
+            0.002657342657,
+            0.855244755245
+          ],
+          "inner_point": [
+            0.286853146853,
+            0.855244755245
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      }
+    ],
+    "properties": {},
+    "category": "KiCad",
+    "description": "",
+    "width": 143,
+    "body_color": "#1d2c3a",
+    "shape": "none",
+    "outline_color": "",
+    "lead_color": "",
+    "text_color": "",
+    "outline_width": 1.2,
+    "lead_width": 1.8,
+    "lead_length": 0.0,
+    "height": 143,
+    "artwork": [
+      {
+        "kind": "rectangle",
+        "points": [
+          [
+            0.286853146853,
+            0.002657342657
+          ],
+          [
+            0.997342657343,
+            0.997342657343
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "ellipse",
+        "points": [
+          [
+            0.324570629371,
+            0.129426573427
+          ],
+          [
+            0.414976223776,
+            0.039020979021
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      }
+    ],
+    "kicad_reference": "U",
+    "kicad_origin": "9c869e47e66afe2fc3da3ad03a2746ef4ca2f4c0b326fb6e66984ee6a9c1c6ab"
+  }
+}

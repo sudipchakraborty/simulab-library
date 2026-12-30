@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "design": {
+    "kind": "kicad-buzer-module-663b619950",
+    "model": "",
+    "name": "BUZER_MODULE_",
+    "pins": [
+      {
+        "pin_id": "1",
+        "label": "VCC",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "1"
+          ],
+          "electrical_type": "power_in",
+          "point": [
+            0.001349693252,
+            0.118265895954
+          ],
+          "inner_point": [
+            0.126012269939,
+            0.118265895954
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "2",
+        "label": "I/O",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "2"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.001349693252,
+            0.353179190751
+          ],
+          "inner_point": [
+            0.126012269939,
+            0.353179190751
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "3",
+        "label": "GND",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "3"
+          ],
+          "electrical_type": "power_in",
+          "point": [
+            0.001349693252,
+            0.588092485549
+          ],
+          "inner_point": [
+            0.126012269939,
+            0.588092485549
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      }
+    ],
+    "properties": {},
+    "category": "KiCad",
+    "description": "",
+    "width": 326,
+    "body_color": "#1d2c3a",
+    "shape": "none",
+    "outline_color": "",
+    "lead_color": "",
+    "text_color": "",
+    "outline_width": 1.2,
+    "lead_width": 1.8,
+    "lead_length": 0.0,
+    "height": 173,
+    "artwork": [
+      {
+        "kind": "rectangle",
+        "points": [
+          [
+            0.126012269939,
+            0.000809248555
+          ],
+          [
+            0.998650306748,
+            0.705549132948
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "ellipse",
+        "points": [
+          [
+            0.723504294479,
+            0.519292485549
+          ],
+          [
+            0.899808588957,
+            0.187065895954
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "ellipse",
+        "points": [
+          [
+            0.672279754601,
+            0.615819653179
+          ],
+          [
+            0.951033128834,
+            0.090538728324
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.319239263804,
+            0.881734104046
+          ],
+          [
+            0.805423312883,
+            0.999190751445
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "BUZER MODULE"
+      }
+    ],
+    "kicad_footprint": "Kicad-Footprint:BUZZER MODULE_MH-FMD",
+    "kicad_reference": "U",
+    "kicad_origin": "76d695d43660b77098fe44afde6a9554f1514ca203d5cb4974d00a9b176d140a"
+  }
+}

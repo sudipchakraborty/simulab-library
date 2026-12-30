@@ -1,0 +1,1590 @@
+{
+  "schemaVersion": 1,
+  "design": {
+    "kind": "kicad-yd-esp32-s3-n16r8-99c72c248e",
+    "model": "",
+    "name": "YD-ESP32-S3-N16R8",
+    "pins": [
+      {
+        "pin_id": "1",
+        "label": "3V3",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "1"
+          ],
+          "electrical_type": "power_in",
+          "point": [
+            0.000407215251,
+            0.050675675676
+          ],
+          "inner_point": [
+            0.038112331081,
+            0.050675675676
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "2",
+        "label": "3V3",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "2"
+          ],
+          "electrical_type": "power_in",
+          "point": [
+            0.000407215251,
+            0.084459459459
+          ],
+          "inner_point": [
+            0.038112331081,
+            0.084459459459
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "3",
+        "label": "EN(Ext.Reset)",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "3"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.000407215251,
+            0.118243243243
+          ],
+          "inner_point": [
+            0.038112331081,
+            0.118243243243
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "4",
+        "label": "GPIO4(UART1-TX(Debug)",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "4"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.000407215251,
+            0.168918918919
+          ],
+          "inner_point": [
+            0.038112331081,
+            0.168918918919
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "5",
+        "label": "GPIO5(UART1-RX(Debug)",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "5"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.000407215251,
+            0.202702702703
+          ],
+          "inner_point": [
+            0.038112331081,
+            0.202702702703
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "6",
+        "label": "GPIO6(UART2-TX(Modbus)",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "6"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.000407215251,
+            0.27027027027
+          ],
+          "inner_point": [
+            0.038112331081,
+            0.27027027027
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "7",
+        "label": "GPIO7(UART2-RX(Modbus)",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "7"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.000407215251,
+            0.304054054054
+          ],
+          "inner_point": [
+            0.038112331081,
+            0.304054054054
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "8",
+        "label": "(RE-DE)GPIO15(10K_Pull_Down)",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "8"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.000407215251,
+            0.337837837838
+          ],
+          "inner_point": [
+            0.038112331081,
+            0.337837837838
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "9",
+        "label": "(DIO/BCLK)GPIO16",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "9"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.000407215251,
+            0.388513513514
+          ],
+          "inner_point": [
+            0.038112331081,
+            0.388513513514
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "10",
+        "label": "(DIO/LRC)GPIO17",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "10"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.000407215251,
+            0.422297297297
+          ],
+          "inner_point": [
+            0.038112331081,
+            0.422297297297
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "11",
+        "label": "(_DIO/DIN)GPIO18",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "11"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.000407215251,
+            0.456081081081
+          ],
+          "inner_point": [
+            0.038112331081,
+            0.456081081081
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "12",
+        "label": "GPIO8(DIO/SO)",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "12"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.000407215251,
+            0.506756756757
+          ],
+          "inner_point": [
+            0.038112331081,
+            0.506756756757
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "13",
+        "label": "GPIO13(DIO/S1)",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "13"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.000407215251,
+            0.540540540541
+          ],
+          "inner_point": [
+            0.038112331081,
+            0.540540540541
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "14",
+        "label": "GPIO46(Input/SIG)",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "14"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.000407215251,
+            0.574324324324
+          ],
+          "inner_point": [
+            0.038112331081,
+            0.574324324324
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "15",
+        "label": "GPIO9(DIO/S2)",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "15"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.000407215251,
+            0.608108108108
+          ],
+          "inner_point": [
+            0.038112331081,
+            0.608108108108
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "16",
+        "label": "(DIO/CS)GPIO10",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "16"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.000407215251,
+            0.658783783784
+          ],
+          "inner_point": [
+            0.038112331081,
+            0.658783783784
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "17",
+        "label": "(DIO/MOSI)GPIO11",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "17"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.000407215251,
+            0.692567567568
+          ],
+          "inner_point": [
+            0.038112331081,
+            0.692567567568
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "18",
+        "label": "(DIO/SCK)GPIO12",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "18"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.000407215251,
+            0.726351351351
+          ],
+          "inner_point": [
+            0.038112331081,
+            0.726351351351
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "19",
+        "label": "(DIO/MISO)GPIO13",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "19"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.000407215251,
+            0.760135135135
+          ],
+          "inner_point": [
+            0.038112331081,
+            0.760135135135
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "20",
+        "label": "DIO/GPIO14",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "20"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.000407215251,
+            0.810810810811
+          ],
+          "inner_point": [
+            0.038112331081,
+            0.810810810811
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "21",
+        "label": "5V",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "21"
+          ],
+          "electrical_type": "power_in",
+          "point": [
+            0.000407215251,
+            0.861486486486
+          ],
+          "inner_point": [
+            0.038112331081,
+            0.861486486486
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "22",
+        "label": "GND",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "22"
+          ],
+          "electrical_type": "power_in",
+          "point": [
+            0.000407215251,
+            0.912162162162
+          ],
+          "inner_point": [
+            0.038112331081,
+            0.912162162162
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "23",
+        "label": "GND",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "23"
+          ],
+          "electrical_type": "power_in",
+          "point": [
+            0.999592784749,
+            0.912162162162
+          ],
+          "inner_point": [
+            0.961887668919,
+            0.912162162162
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "24",
+        "label": "GND",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "24"
+          ],
+          "electrical_type": "power_in",
+          "point": [
+            0.999592784749,
+            0.878378378378
+          ],
+          "inner_point": [
+            0.961887668919,
+            0.878378378378
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "25",
+        "label": "(Native_USB_D)GPIO19",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "25"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.999592784749,
+            0.827702702703
+          ],
+          "inner_point": [
+            0.961887668919,
+            0.827702702703
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "26",
+        "label": "(Native_USB_D+)GPIO20",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "26"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.999592784749,
+            0.793918918919
+          ],
+          "inner_point": [
+            0.961887668919,
+            0.793918918919
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "27",
+        "label": "GPIO21(SDA)",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "27"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.999592784749,
+            0.743243243243
+          ],
+          "inner_point": [
+            0.961887668919,
+            0.743243243243
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "28",
+        "label": "GPIO47(SCL)",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "28"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.999592784749,
+            0.709459459459
+          ],
+          "inner_point": [
+            0.961887668919,
+            0.709459459459
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "29",
+        "label": "(WS2812)GPIO48",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "29"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.999592784749,
+            0.658783783784
+          ],
+          "inner_point": [
+            0.961887668919,
+            0.658783783784
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "30",
+        "label": "(DIO/S3)GPIO48",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "30"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.999592784749,
+            0.608108108108
+          ],
+          "inner_point": [
+            0.961887668919,
+            0.608108108108
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "31",
+        "label": "(BOOT_Strapping_pin)GPIO0",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "31"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.999592784749,
+            0.574324324324
+          ],
+          "inner_point": [
+            0.961887668919,
+            0.574324324324
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "32",
+        "label": "(Recerved_for_octal_PSRAM)GPIO35",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "32"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.999592784749,
+            0.523648648649
+          ],
+          "inner_point": [
+            0.961887668919,
+            0.523648648649
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "33",
+        "label": "(Recerved_for_octal_PSRAM)GPIO36",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "33"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.999592784749,
+            0.489864864865
+          ],
+          "inner_point": [
+            0.961887668919,
+            0.489864864865
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "34",
+        "label": "(Recerved_for_octal_PSRAM)GPIO37",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "34"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.999592784749,
+            0.456081081081
+          ],
+          "inner_point": [
+            0.961887668919,
+            0.456081081081
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "35",
+        "label": "(DIO/R-PWM)GPIO38",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "35"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.999592784749,
+            0.405405405405
+          ],
+          "inner_point": [
+            0.961887668919,
+            0.405405405405
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "36",
+        "label": "DIO/GPIO39",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "36"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.999592784749,
+            0.35472972973
+          ],
+          "inner_point": [
+            0.961887668919,
+            0.35472972973
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "37",
+        "label": "(DIO/PWM_EN)GPIO40",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "37"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.999592784749,
+            0.304054054054
+          ],
+          "inner_point": [
+            0.961887668919,
+            0.304054054054
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "38",
+        "label": "(DIO/L-PWM)GPIO41",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "38"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.999592784749,
+            0.27027027027
+          ],
+          "inner_point": [
+            0.961887668919,
+            0.27027027027
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "39",
+        "label": "(DIO)GPIO42",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "39"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.999592784749,
+            0.236486486486
+          ],
+          "inner_point": [
+            0.961887668919,
+            0.236486486486
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "40",
+        "label": "(Boot-Sensitive)GPIO2",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "40"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.999592784749,
+            0.202702702703
+          ],
+          "inner_point": [
+            0.961887668919,
+            0.202702702703
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "41",
+        "label": "(DIO)GPIO1",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "41"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.999592784749,
+            0.168918918919
+          ],
+          "inner_point": [
+            0.961887668919,
+            0.168918918919
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "42",
+        "label": "(UARTO-RX)GPIO44",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "42"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.999592784749,
+            0.101351351351
+          ],
+          "inner_point": [
+            0.961887668919,
+            0.101351351351
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "43",
+        "label": "(UARTO-TX)GPIO43",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "43"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.999592784749,
+            0.135135135135
+          ],
+          "inner_point": [
+            0.961887668919,
+            0.135135135135
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "44",
+        "label": "GND",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "44"
+          ],
+          "electrical_type": "power_in",
+          "point": [
+            0.999592784749,
+            0.050675675676
+          ],
+          "inner_point": [
+            0.961887668919,
+            0.050675675676
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      }
+    ],
+    "properties": {},
+    "category": "KiCad",
+    "description": "",
+    "width": 896,
+    "body_color": "#1d2c3a",
+    "shape": "none",
+    "outline_color": "",
+    "lead_color": "",
+    "text_color": "",
+    "outline_width": 1.2,
+    "lead_width": 1.8,
+    "lead_length": 0.0,
+    "height": 1000,
+    "artwork": [
+      {
+        "kind": "rectangle",
+        "points": [
+          [
+            0.038112331081,
+            0.033783783784
+          ],
+          [
+            0.961887668919,
+            0.945945945946
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            0.038112331081,
+            0.152027027027
+          ],
+          [
+            0.396310931467,
+            0.152027027027
+          ],
+          [
+            0.396310931467,
+            0.219594594595
+          ],
+          [
+            0.038112331081,
+            0.219594594595
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            0.038112331081,
+            0.253378378378
+          ],
+          [
+            0.509426278958,
+            0.253378378378
+          ],
+          [
+            0.509426278958,
+            0.35472972973
+          ],
+          [
+            0.038112331081,
+            0.35472972973
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            0.038112331081,
+            0.371621621622
+          ],
+          [
+            0.320900699807,
+            0.371621621622
+          ],
+          [
+            0.320900699807,
+            0.472972972973
+          ],
+          [
+            0.038112331081,
+            0.472972972973
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            0.038112331081,
+            0.489864864865
+          ],
+          [
+            0.320900699807,
+            0.489864864865
+          ],
+          [
+            0.320900699807,
+            0.625
+          ],
+          [
+            0.038112331081,
+            0.625
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            0.038112331081,
+            0.641891891892
+          ],
+          [
+            0.320900699807,
+            0.641891891892
+          ],
+          [
+            0.320900699807,
+            0.777027027027
+          ],
+          [
+            0.038112331081,
+            0.777027027027
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            0.207785352317,
+            0.945945945946
+          ],
+          [
+            0.207785352317,
+            0.89527027027
+          ],
+          [
+            0.283195583977,
+            0.89527027027
+          ],
+          [
+            0.283195583977,
+            0.945945945946
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            0.339753257722,
+            0.033783783784
+          ],
+          [
+            0.339753257722,
+            0
+          ],
+          [
+            0.660246742278,
+            0
+          ],
+          [
+            0.660246742278,
+            0.033783783784
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            0.547131394788,
+            0.945945945946
+          ],
+          [
+            0.547131394788,
+            0.89527027027
+          ],
+          [
+            0.679099300193,
+            0.89527027027
+          ],
+          [
+            0.679099300193,
+            0.945945945946
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            0.660246742278,
+            0.084459459459
+          ],
+          [
+            0.660246742278,
+            0.152027027027
+          ],
+          [
+            0.961887668919,
+            0.152027027027
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            0.641394184363,
+            0.405405405405
+          ],
+          [
+            0.63685501575,
+            0.401037103502
+          ],
+          [
+            0.632675218726,
+            0.396389785582
+          ],
+          [
+            0.628876093009,
+            0.391487133791
+          ],
+          [
+            0.625476998464,
+            0.386354131426
+          ],
+          [
+            0.62249525645,
+            0.381016935619
+          ],
+          [
+            0.619946061548,
+            0.375502744048
+          ],
+          [
+            0.617842404134,
+            0.369839656338
+          ],
+          [
+            0.61619500418,
+            0.36405653087
+          ],
+          [
+            0.61501225663,
+            0.358182837722
+          ],
+          [
+            0.614300188616,
+            0.352248508496
+          ],
+          [
+            0.614062428746,
+            0.346283783784
+          ],
+          [
+            0.614262226639,
+            0.340815377156
+          ],
+          [
+            0.614860764735,
+            0.335370387559
+          ],
+          [
+            0.61585547995,
+            0.329972131746
+          ],
+          [
+            0.617242112675,
+            0.324643726347
+          ],
+          [
+            0.619014725016,
+            0.319407988872
+          ],
+          [
+            0.621165726219,
+            0.314287340008
+          ],
+          [
+            0.623685905182,
+            0.309303707603
+          ],
+          [
+            0.626564469893,
+            0.304478432768
+          ],
+          [
+            0.629789093645,
+            0.29983217849
+          ],
+          [
+            0.633345967826,
+            0.295384841146
+          ],
+          [
+            0.637219861046,
+            0.291155465302
+          ],
+          [
+            0.641394184363,
+            0.287162162162
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "line",
+        "points": [
+          [
+            0.961887668919,
+            0.084459459459
+          ],
+          [
+            0.660246742278,
+            0.084459459459
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            0.961887668919,
+            0.253378378378
+          ],
+          [
+            0.641394184363,
+            0.253378378378
+          ],
+          [
+            0.641394184363,
+            0.320945945946
+          ],
+          [
+            0.961887668919,
+            0.320945945946
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            0.961887668919,
+            0.388513513514
+          ],
+          [
+            0.641394184363,
+            0.388513513514
+          ],
+          [
+            0.641394184363,
+            0.422297297297
+          ],
+          [
+            0.961887668919,
+            0.422297297297
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            0.961887668919,
+            0.591216216216
+          ],
+          [
+            0.716804416023,
+            0.591216216216
+          ],
+          [
+            0.716804416023,
+            0.625
+          ],
+          [
+            0.961887668919,
+            0.625
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            0.961887668919,
+            0.692567567568
+          ],
+          [
+            0.773362089768,
+            0.692567567568
+          ],
+          [
+            0.773362089768,
+            0.760135135135
+          ],
+          [
+            0.961887668919,
+            0.760135135135
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            0.961887668919,
+            0.777027027027
+          ],
+          [
+            0.603689068533,
+            0.777027027027
+          ],
+          [
+            0.603689068533,
+            0.844594594595
+          ],
+          [
+            0.961887668919,
+            0.844594594595
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.22710922418,
+            0.913851351351
+          ],
+          [
+            0.263871712114,
+            0.930743243243
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "OTG"
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.336454060087,
+            0.548986486486
+          ],
+          [
+            0.373216548021,
+            0.565878378378
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "12S"
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.348236908784,
+            0.407094594595
+          ],
+          [
+            0.421761884653,
+            0.423986486486
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "MODBUS"
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.355306618002,
+            0.694256756757
+          ],
+          [
+            0.490102407095,
+            0.711148648649
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "SPI/MICROSD"
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.418462687017,
+            0.177364864865
+          ],
+          [
+            0.479733500241,
+            0.194256756757
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "DEBUG"
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.301105513996,
+            0.966216216216
+          ],
+          [
+            0.717747043919,
+            1
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "YD-ESP32-S3-N16R8"
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.589078336149,
+            0.913851351351
+          ],
+          [
+            0.625840824083,
+            0.930743243243
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "COM"
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.562684755068,
+            0.853040540541
+          ],
+          [
+            0.795513845319,
+            0.869932432432
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "PENDRIVE/USB DEVICE"
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.646107323842,
+            0.065878378378
+          ],
+          [
+            0.817665600869,
+            0.08277027027
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "PROGRAM UPLOAD"
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.721046241554,
+            0.717905405405
+          ],
+          [
+            0.757808729488,
+            0.734797297297
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "12C"
+      }
+    ],
+    "kicad_footprint": "Kicad-Footprint:YD-ESP32-S3-N16R8",
+    "kicad_reference": "U",
+    "kicad_origin": "f6a2a304be778dffc2dd4d0158997820f0a6b1669f23b325525cdd23e7a14112"
+  }
+}

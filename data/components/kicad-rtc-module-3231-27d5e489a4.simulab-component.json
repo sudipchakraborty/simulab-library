@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "design": {
+    "kind": "kicad-rtc-module-3231-27d5e489a4",
+    "model": "ds3231",
+    "name": "RTC_MODULE_3231",
+    "pins": [
+      {
+        "pin_id": "1",
+        "label": "SCL",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "1"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.000737100737,
+            0.067946843854
+          ],
+          "inner_point": [
+            0.10058968059,
+            0.067946843854
+          ],
+          "show_name": true,
+          "show_number": true
+        },
+        "model_pin_id": "SCL"
+      },
+      {
+        "pin_id": "2",
+        "label": "SDA",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "2"
+          ],
+          "electrical_type": "bidirectional",
+          "point": [
+            0.000737100737,
+            0.270471760797
+          ],
+          "inner_point": [
+            0.10058968059,
+            0.270471760797
+          ],
+          "show_name": true,
+          "show_number": true
+        },
+        "model_pin_id": "SDA"
+      },
+      {
+        "pin_id": "3",
+        "label": "VCC",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "3"
+          ],
+          "electrical_type": "power_in",
+          "point": [
+            0.000737100737,
+            0.540504983389
+          ],
+          "inner_point": [
+            0.10058968059,
+            0.540504983389
+          ],
+          "show_name": true,
+          "show_number": true
+        },
+        "model_pin_id": "VCC"
+      },
+      {
+        "pin_id": "4",
+        "label": "GND",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "4"
+          ],
+          "electrical_type": "power_in",
+          "point": [
+            0.000737100737,
+            0.743029900332
+          ],
+          "inner_point": [
+            0.10058968059,
+            0.743029900332
+          ],
+          "show_name": true,
+          "show_number": true
+        },
+        "model_pin_id": "GND"
+      },
+      {
+        "pin_id": "5",
+        "label": "GND",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "5"
+          ],
+          "electrical_type": "no_connect",
+          "point": [
+            0.999262899263,
+            0.743029900332
+          ],
+          "inner_point": [
+            0.89941031941,
+            0.743029900332
+          ],
+          "show_name": true,
+          "show_number": true
+        },
+        "model_pin_id": "GND"
+      },
+      {
+        "pin_id": "6",
+        "label": "VCC",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "6"
+          ],
+          "electrical_type": "no_connect",
+          "point": [
+            0.999262899263,
+            0.608013289037
+          ],
+          "inner_point": [
+            0.89941031941,
+            0.608013289037
+          ],
+          "show_name": true,
+          "show_number": true
+        },
+        "model_pin_id": "VCC"
+      },
+      {
+        "pin_id": "7",
+        "label": "SDA",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "7"
+          ],
+          "electrical_type": "no_connect",
+          "point": [
+            0.999262899263,
+            0.472996677741
+          ],
+          "inner_point": [
+            0.89941031941,
+            0.472996677741
+          ],
+          "show_name": true,
+          "show_number": true
+        },
+        "model_pin_id": "SDA"
+      },
+      {
+        "pin_id": "8",
+        "label": "SCL",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "8"
+          ],
+          "electrical_type": "no_connect",
+          "point": [
+            0.999262899263,
+            0.337980066445
+          ],
+          "inner_point": [
+            0.89941031941,
+            0.337980066445
+          ],
+          "show_name": true,
+          "show_number": true
+        },
+        "model_pin_id": "SCL"
+      },
+      {
+        "pin_id": "9",
+        "label": "SQW",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "9"
+          ],
+          "electrical_type": "no_connect",
+          "point": [
+            0.999262899263,
+            0.20296345515
+          ],
+          "inner_point": [
+            0.89941031941,
+            0.20296345515
+          ],
+          "show_name": true,
+          "show_number": true
+        },
+        "model_pin_id": "SQW"
+      },
+      {
+        "pin_id": "10",
+        "label": "32K",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "10"
+          ],
+          "electrical_type": "no_connect",
+          "point": [
+            0.999262899263,
+            0.067946843854
+          ],
+          "inner_point": [
+            0.89941031941,
+            0.067946843854
+          ],
+          "show_name": true,
+          "show_number": true
+        },
+        "model_pin_id": "32K"
+      }
+    ],
+    "properties": {
+      "address": 104,
+      "epoch": "2026-01-01T00:00:00Z"
+    },
+    "category": "KiCad",
+    "description": "",
+    "width": 407,
+    "body_color": "#1d2c3a",
+    "shape": "none",
+    "outline_color": "",
+    "lead_color": "",
+    "text_color": "",
+    "outline_width": 1.2,
+    "lead_width": 1.8,
+    "lead_length": 0.0,
+    "height": 301,
+    "artwork": [
+      {
+        "kind": "rectangle",
+        "points": [
+          [
+            0.10058968059,
+            0.000438538206
+          ],
+          [
+            0.89941031941,
+            0.81053820598
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.207931203931,
+            0.918551495017
+          ],
+          [
+            0.792068796069,
+            0.999561461794
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "RTC MODULE 3231"
+      }
+    ],
+    "kicad_reference": "U",
+    "kicad_origin": "5174fa8525a6325edb5c61f5bc5b904ff709fe35471dae529234e010a15328f0"
+  }
+}

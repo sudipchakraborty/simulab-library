@@ -1,0 +1,424 @@
+{
+  "schemaVersion": 1,
+  "design": {
+    "kind": "kicad-bts7960b-b1d275c698",
+    "model": "",
+    "name": "BTS7960B",
+    "pins": [
+      {
+        "pin_id": "1",
+        "label": "RPWM",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "1"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.000327868852,
+            0.088344827586
+          ],
+          "inner_point": [
+            0.111366120219,
+            0.088344827586
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "2",
+        "label": "LPWM",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "2"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.000327868852,
+            0.175931034483
+          ],
+          "inner_point": [
+            0.111366120219,
+            0.175931034483
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "3",
+        "label": "R_EN",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "3"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.000327868852,
+            0.263517241379
+          ],
+          "inner_point": [
+            0.111366120219,
+            0.263517241379
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "4",
+        "label": "L_EN",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "4"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.000327868852,
+            0.351103448276
+          ],
+          "inner_point": [
+            0.111366120219,
+            0.351103448276
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "5",
+        "label": "R_IS",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "5"
+          ],
+          "electrical_type": "no_connect",
+          "point": [
+            0.000327868852,
+            0.482482758621
+          ],
+          "inner_point": [
+            0.111366120219,
+            0.482482758621
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "6",
+        "label": "L_IS",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "6"
+          ],
+          "electrical_type": "no_connect",
+          "point": [
+            0.000327868852,
+            0.570068965517
+          ],
+          "inner_point": [
+            0.111366120219,
+            0.570068965517
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "7",
+        "label": "VCC",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "7"
+          ],
+          "electrical_type": "power_in",
+          "point": [
+            0.000327868852,
+            0.701448275862
+          ],
+          "inner_point": [
+            0.111366120219,
+            0.701448275862
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "8",
+        "label": "GND",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "8"
+          ],
+          "electrical_type": "power_in",
+          "point": [
+            0.000327868852,
+            0.789034482759
+          ],
+          "inner_point": [
+            0.111366120219,
+            0.789034482759
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "9",
+        "label": "B+",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "9"
+          ],
+          "electrical_type": "bidirectional",
+          "point": [
+            0.999672131148,
+            0.219724137931
+          ],
+          "inner_point": [
+            0.888633879781,
+            0.219724137931
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "10",
+        "label": "B-",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "10"
+          ],
+          "electrical_type": "bidirectional",
+          "point": [
+            0.999672131148,
+            0.394896551724
+          ],
+          "inner_point": [
+            0.888633879781,
+            0.394896551724
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "11",
+        "label": "M+",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "11"
+          ],
+          "electrical_type": "bidirectional",
+          "point": [
+            0.999672131148,
+            0.570068965517
+          ],
+          "inner_point": [
+            0.888633879781,
+            0.570068965517
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "12",
+        "label": "M-",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "12"
+          ],
+          "electrical_type": "bidirectional",
+          "point": [
+            0.999672131148,
+            0.74524137931
+          ],
+          "inner_point": [
+            0.888633879781,
+            0.74524137931
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      }
+    ],
+    "properties": {},
+    "category": "KiCad",
+    "description": "",
+    "width": 366,
+    "body_color": "#1d2c3a",
+    "shape": "none",
+    "outline_color": "",
+    "lead_color": "",
+    "text_color": "",
+    "outline_width": 1.2,
+    "lead_width": 1.8,
+    "lead_length": 0.0,
+    "height": 464,
+    "artwork": [
+      {
+        "kind": "rectangle",
+        "points": [
+          [
+            0.111366120219,
+            0.00075862069
+          ],
+          [
+            0.888633879781,
+            0.876620689655
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "ellipse",
+        "points": [
+          [
+            0.122159562842,
+            0.869286206897
+          ],
+          [
+            0.179672131148,
+            0.823920689655
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "ellipse",
+        "points": [
+          [
+            0.122356284153,
+            0.055813793103
+          ],
+          [
+            0.179868852459,
+            0.010448275862
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "rectangle",
+        "points": [
+          [
+            0.387405464481,
+            0.014044827586
+          ],
+          [
+            0.609481967213,
+            0.057837931034
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "rectangle",
+        "points": [
+          [
+            0.388896174863,
+            0.811172413793
+          ],
+          [
+            0.610972677596,
+            0.854965517241
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "ellipse",
+        "points": [
+          [
+            0.635973770492,
+            0.065717241379
+          ],
+          [
+            0.707615300546,
+            0.009206896552
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "ellipse",
+        "points": [
+          [
+            0.818338797814,
+            0.056013793103
+          ],
+          [
+            0.87585136612,
+            0.010648275862
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "ellipse",
+        "points": [
+          [
+            0.818456830601,
+            0.868003448276
+          ],
+          [
+            0.875969398907,
+            0.822637931034
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.269040437158,
+            0.929172413793
+          ],
+          [
+            0.730959562842,
+            0.99924137931
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "BTS7960B"
+      }
+    ],
+    "kicad_reference": "U",
+    "kicad_origin": "cc4759bd18e9975860c00606523a5529a16a73ff46262ed9b3791d1ac9bd6583"
+  }
+}

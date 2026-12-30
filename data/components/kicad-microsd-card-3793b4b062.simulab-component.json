@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "design": {
+    "kind": "kicad-microsd-card-3793b4b062",
+    "model": "microsd-module",
+    "name": "MICROSD_CARD",
+    "pins": [
+      {
+        "pin_id": "CS",
+        "label": "CS",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "1"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.997342657343,
+            0.083606557377
+          ],
+          "inner_point": [
+            0.713146853147,
+            0.083606557377
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "SCK",
+        "label": "SCK",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "2"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.997342657343,
+            0.250163934426
+          ],
+          "inner_point": [
+            0.713146853147,
+            0.250163934426
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "MOSI",
+        "label": "MOSI",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "3"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.997342657343,
+            0.416721311475
+          ],
+          "inner_point": [
+            0.713146853147,
+            0.416721311475
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "MISO",
+        "label": "MISO",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "4"
+          ],
+          "electrical_type": "input",
+          "point": [
+            0.997342657343,
+            0.583278688525
+          ],
+          "inner_point": [
+            0.713146853147,
+            0.583278688525
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "VCC",
+        "label": "VCC",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "5"
+          ],
+          "electrical_type": "power_in",
+          "point": [
+            0.997342657343,
+            0.749836065574
+          ],
+          "inner_point": [
+            0.713146853147,
+            0.749836065574
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "GND",
+        "label": "GND",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "6"
+          ],
+          "electrical_type": "power_in",
+          "point": [
+            0.997342657343,
+            0.916393442623
+          ],
+          "inner_point": [
+            0.713146853147,
+            0.916393442623
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      }
+    ],
+    "properties": {},
+    "category": "KiCad",
+    "description": "",
+    "width": 143,
+    "body_color": "#1d2c3a",
+    "shape": "none",
+    "outline_color": "",
+    "lead_color": "",
+    "text_color": "",
+    "outline_width": 1.2,
+    "lead_width": 1.8,
+    "lead_length": 0.0,
+    "height": 244,
+    "artwork": [
+      {
+        "kind": "rectangle",
+        "points": [
+          [
+            0.002657342657,
+            0.000327868852
+          ],
+          [
+            0.713146853147,
+            0.999672131148
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      }
+    ],
+    "kicad_footprint": "Kicad-Footprint:MICROSD CARD ADAPTER",
+    "kicad_reference": "U",
+    "kicad_origin": "57ed90d57cc68b272115ad06bc9ff03712223bb1bfc1e03906b7b5044f5a2d27"
+  }
+}

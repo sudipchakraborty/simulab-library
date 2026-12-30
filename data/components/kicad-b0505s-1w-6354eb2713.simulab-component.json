@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "design": {
+    "kind": "kicad-b0505s-1w-6354eb2713",
+    "model": "",
+    "name": "B0505S-1W",
+    "pins": [
+      {
+        "pin_id": "1",
+        "label": "GND",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "1"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.999087719298,
+            0.508466666667
+          ],
+          "inner_point": [
+            0.85649122807,
+            0.508466666667
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "2",
+        "label": "Vin",
+        "side": "right",
+        "kicad": {
+          "numbers": [
+            "2"
+          ],
+          "electrical_type": "output",
+          "point": [
+            0.999087719298,
+            0.1698
+          ],
+          "inner_point": [
+            0.85649122807,
+            0.1698
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "3",
+        "label": "0V",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "3"
+          ],
+          "electrical_type": "power_in",
+          "point": [
+            0.000912280702,
+            0.508466666667
+          ],
+          "inner_point": [
+            0.14350877193,
+            0.508466666667
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      },
+      {
+        "pin_id": "4",
+        "label": "+VO",
+        "side": "left",
+        "kicad": {
+          "numbers": [
+            "4"
+          ],
+          "electrical_type": "power_in",
+          "point": [
+            0.000912280702,
+            0.1698
+          ],
+          "inner_point": [
+            0.14350877193,
+            0.1698
+          ],
+          "show_name": true,
+          "show_number": true
+        }
+      }
+    ],
+    "properties": {},
+    "category": "KiCad",
+    "description": "",
+    "width": 285,
+    "body_color": "#1d2c3a",
+    "shape": "none",
+    "outline_color": "",
+    "lead_color": "",
+    "text_color": "",
+    "outline_width": 1.2,
+    "lead_width": 1.8,
+    "lead_length": 0.0,
+    "height": 120,
+    "artwork": [
+      {
+        "kind": "rectangle",
+        "points": [
+          [
+            0.14350877193,
+            0.000466666667
+          ],
+          [
+            0.85649122807,
+            0.6778
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "rectangle",
+        "points": [
+          [
+            0.413386666667,
+            0.097253333333
+          ],
+          [
+            0.456558596491,
+            0.605253333333
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "rectangle",
+        "points": [
+          [
+            0.556151578947,
+            0.097266666667
+          ],
+          [
+            0.599323508772,
+            0.605266666667
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8
+      },
+      {
+        "kind": "text",
+        "points": [
+          [
+            0.277192982456,
+            0.8302
+          ],
+          [
+            0.694287719298,
+            0.999533333333
+          ]
+        ],
+        "stroke": "",
+        "fill": "",
+        "width": 1.8,
+        "text": "B0505S-1W"
+      }
+    ],
+    "kicad_reference": "U",
+    "kicad_origin": "fd0c87804a430091f5cc75ba2772e5106db089d7ea21e876f2107cea5121b8b2"
+  }
+}

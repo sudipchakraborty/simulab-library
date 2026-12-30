@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "name": "LED",
+  "component_kind": "led",
+  "pads": [
+    {
+      "number": "1",
+      "pin_id": "",
+      "kind": "through_hole",
+      "shape": "circle",
+      "x": 0,
+      "y": 0,
+      "width": 1.8,
+      "height": 1.8,
+      "drill": 0.9,
+      "rotation": 0
+    },
+    {
+      "number": "2",
+      "pin_id": "",
+      "kind": "through_hole",
+      "shape": "circle",
+      "x": 2.3,
+      "y": 0,
+      "width": 1.8,
+      "height": 1.8,
+      "drill": 0.9,
+      "rotation": 0
+    },
+    {
+      "number": "3",
+      "pin_id": "",
+      "kind": "through_hole",
+      "shape": "circle",
+      "x": 4.6,
+      "y": 0,
+      "width": 1.8,
+      "height": 1.8,
+      "drill": 0.9,
+      "rotation": 0
+    },
+    {
+      "number": "4",
+      "pin_id": "",
+      "kind": "through_hole",
+      "shape": "circle",
+      "x": 6.9,
+      "y": 0,
+      "width": 1.8,
+      "height": 1.8,
+      "drill": 0.9,
+      "rotation": 0
+    },
+    {
+      "number": "5",
+      "pin_id": "",
+      "kind": "through_hole",
+      "shape": "circle",
+      "x": 9.2,
+      "y": 0,
+      "width": 1.8,
+      "height": 1.8,
+      "drill": 0.9,
+      "rotation": 0
+    }
+  ],
+  "description": "",
+  "body_width": 0.0,
+  "body_height": 0.0
+}
